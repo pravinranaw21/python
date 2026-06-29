@@ -1,0 +1,8 @@
+print("Hello python")
+name=("pravin")
+print(name)
+school=("president")
+print(school)
+print("welcome to proggramming")
+print=(number)
+print("number=3")
